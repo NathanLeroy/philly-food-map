@@ -1,8 +1,10 @@
 node_modules/
 dist/
 .wrangler/
+.git/
+*.git/
+.DS_Store
 .dev.vars
 .dev.vars.*
 .env.local
 .env.*.local
-.DS_Store
