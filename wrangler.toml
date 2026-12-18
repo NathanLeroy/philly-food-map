@@ -1,0 +1,9 @@
+name = "philly-food-api"
+main = "worker/index.js"
+compatibility_date = "2026-12-17"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "philly-food-map"
+database_id = "9b3255d1-9dd7-4e96-9b84-15a976bd3b86"

@@ -1,0 +1,254 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: Georgia,'Times New Roman',serif;
+}
+button,input,select,textarea {
+  font: inherit;
+  border-radius: 0;
+}
+button {
+  cursor: pointer;
+  border: 2px solid #000;
+  background: #fff;
+  padding: 9px 13px;
+}
+button:hover {
+  background: #eee;
+}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {
+  outline: 3px solid #28744b;
+  outline-offset: 2px;
+}
+.app {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  padding: 20px 26px;
+  border-bottom: 2px solid #000;
+}
+h1 {
+  font-size: 32px;
+  margin: 0 0 5px;
+}
+p {
+  margin: 6px 0;
+  line-height: 1.4;
+}
+main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+aside {
+  width: 290px;
+  flex-shrink: 0;
+  border-right: 2px solid #000;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+section {
+  padding: 22px;
+  border-bottom: 2px solid #000;
+}
+h2 {
+  font-size: 19px;
+  margin: 0 0 14px;
+}
+output {
+  display: block;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+input[type=range] {
+  width: 100%;
+  accent-color: #000;
+}
+.range {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-transform: capitalize;
+  margin: 8px 0;
+}
+.check input {
+  accent-color: #000;
+}
+article {
+  padding: 12px 0;
+  border-bottom: 1px solid #ccc;
+  font-size: 14px;
+}
+footer {
+  margin-top: auto;
+  padding: 20px;
+  font-size: 13px;
+  color: #555;
+}
+.map-area {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+.map {
+  height: 100%;
+  width: 100%;
+  background: #fff;
+  z-index: 0;
+}
+.add,.primary {
+  background: #000;
+  color: #fff;
+}
+.add:hover,.primary:hover {
+  background: #333;
+}
+.add {
+  position: absolute;
+  bottom: 32px;
+  right: 18px;
+  z-index: 500;
+}
+.legend {
+  display: flex;
+  gap: 22px;
+  padding: 12px 24px;
+  border-top: 2px solid #000;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.legend i {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1px solid #000;
+}
+.notice,.pick {
+  position: absolute;
+  top: 12px;
+  left: 55px;
+  right: 15px;
+  background: #fff;
+  border: 2px solid #000;
+  padding: 10px;
+  z-index: 500;
+  font-size: 14px;
+}
+.pick {
+  top: 85px;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 600;
+  background: #ffffffb8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+.form {
+  width: 440px;
+  max-height: 100%;
+  overflow: auto;
+  background: #fff;
+  border: 2px solid #000;
+  padding: 20px;
+  display: grid;
+  gap: 12px;
+}
+.form-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #000;
+  padding-bottom: 10px;
+}
+.form-title h2 {
+  margin: 0;
+}
+.form label:not(.check) {
+  display: grid;
+  gap: 5px;
+}
+.form input:not([type=checkbox]),.form select,.form textarea {
+  width: 100%;
+  border: 1px solid #000;
+  padding: 8px;
+  background: #fff;
+}
+.diet-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.leaflet-container,.leaflet-popup-content {
+  font-family: Georgia,serif;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 0;
+  border: 2px solid #000;
+  box-shadow: none;
+}
+.popup-meal {
+  border-top: 1px solid #000;
+  padding: 8px 0;
+}
+.popup-meal p {
+  margin: 4px 0;
+}
+.leaflet-bar,.leaflet-bar a {
+  border-radius: 0!important;
+  box-shadow: none!important;
+}
+@media(max-width:650px) {
+  header {
+    padding: 12px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  main {
+    flex-direction: column;
+  }
+  aside {
+    width: 100%;
+    max-height: 35%;
+    border-right: 0;
+    border-bottom: 2px solid #000;
+  }
+  section {
+    padding: 12px;
+  }
+  footer {
+    display: none;
+  }
+  .legend {
+    padding: 8px;
+    gap: 10px;
+  }
+  .add {
+    right: 10px;
+    bottom: 28px;
+  }
+  .form {
+    padding: 12px;
+  }
+}
